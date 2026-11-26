@@ -2,7 +2,7 @@ plugins {
 	java
 	`maven-publish`
 	`java-library`
-	id("com.google.protobuf") version "0.9.6"
+	id("com.google.protobuf") version "0.10.1"
 }
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
@@ -24,7 +24,7 @@ protobuf {
 
 publishing {
 	repositories {
-		maven("https://repo.knockturnmc.com/content/repositories/knockturn-public-snapshot/") {
+		maven("https://repo.knockturnmc.com/content/repositories/knockturn-public-release/") {
 			name = "knockturnPublic"
 			credentials(PasswordCredentials::class)
 		}
