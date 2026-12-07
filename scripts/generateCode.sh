@@ -16,4 +16,5 @@ go list -f '{{.Dir}}' -m | while read module; do
   popd >/dev/null
 done
 
+go install google.golang.org/protobuf/cmd/protoc-gen-go@latest
 protoc -I "marauder-proto/src/main" --go_out "marauder-proto/src/main/golang" "marauder-proto/src/main/proto/servers.proto"

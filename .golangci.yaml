@@ -44,6 +44,8 @@ linters:
       rules:
         - name: unused-parameter
           disabled: true
+    cyclop:
+      max-complexity: 15
   exclusions:
     rules:
       - linters:

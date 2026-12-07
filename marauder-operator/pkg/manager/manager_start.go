@@ -82,6 +82,8 @@ func (d DockerBasedManager) starDockerContainer(ctx context.Context, server netw
 	resource.NanoCPUs = int64(server.CPU * 1_000_000_000)
 	environment := []string{
 		fmt.Sprintf("SERVER_MEMORY=%dM", server.Memory),
+		"MARAUDER_FQN=" + server.FullyQualifiedName(),
+		"MARAUDER_UUID=" + server.UUID.String(),
 	}
 
 	if server.ManagementSocketPath != "" {
